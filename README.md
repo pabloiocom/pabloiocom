@@ -6,7 +6,7 @@ Solo builder making reusable AI agent workflows and native macOS utilities. [pab
 
 | Project | What it is | License |
 |---|---|---|
-| **[skills](https://github.com/pabloiocom/skills)** | 9 operational Agent Skills (`SKILL.md`) for Claude Code, Codex, Antigravity, and Cursor (`deepen-task`, `boil-the-ocean`, `no-fake-success`, `stop-patching`, `compact-safe-handoff`, `design-taste`, `clear-over-clever`, `pre-publish-audit`, `audit-skills`). | `MIT` |
+| **[skills](https://github.com/pabloiocom/skills)** | Solo-builder agent stack: drop-in `AGENTS.md` workflow, 9 operational Agent Skills (`SKILL.md`), and verification scripts for Claude Code, Codex, Antigravity, and Cursor. | `MIT` |
 | **[PasteSlip](https://github.com/pabloiocom/pasteslip)** ([pasteslip.com](https://pasteslip.com)) | Native AppKit clipboard history manager for macOS. Two-pane pinned strip, live hover image and GIF preview, zero telemetry. | `GPL-3.0` |
 
 ---
