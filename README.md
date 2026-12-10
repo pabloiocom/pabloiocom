@@ -8,6 +8,7 @@ Solo builder making reusable AI agent workflows and native macOS utilities. [pab
 |---|---|---|
 | **[skills](https://github.com/pabloiocom/skills)** | Solo-builder agent stack: drop-in `AGENTS.md` workflow, 9 operational Agent Skills (`SKILL.md`), and verification scripts for Claude Code, Codex, Antigravity, and Cursor. | `MIT` |
 | **[PasteSlip](https://github.com/pabloiocom/pasteslip)** ([pasteslip.com](https://pasteslip.com)) | Native AppKit clipboard history manager for macOS. Two-pane pinned strip, live hover image and GIF preview, zero telemetry. | `GPL-3.0` |
+| **[Maxsmooth](https://github.com/pabloiocom/maxsmooth)** ([maxsmooth.com](https://maxsmooth.com)) | Interactive WebGL fluid visual spa in the browser. Real-time fluid physics, perspective dice randomizer, light and dark themes, zero tracking. | `MIT` |
 
 ---
 
